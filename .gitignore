@@ -1,5 +1,9 @@
 .vscode/
 .venv/
-# Dataset besar, simpan lokal saja
-tugas_ensemble/creditcard.csv
-tugas_sequential_pattern/OnlineRetail.xlsx
+
+# Dataset (simpan lokal saja)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
